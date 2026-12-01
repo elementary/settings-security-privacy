@@ -8,83 +8,83 @@ msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-02-23 22:24+0000\n"
-"PO-Revision-Date: 2024-08-07 18:16+0000\n"
-"Last-Translator: anonymous <noreply@weblate.org>\n"
-"Language-Team: Armenian <https://l10n.elementary.io/projects/switchboard/"
-"switchboard-plug-security-privacy/hy/>\n"
+"PO-Revision-Date: 2026-12-01 19:05+0000\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
+"Language-Team: Armenian <https://l10n.elementaryos.org/projects/settings/"
+"security-privacy/hy/>\n"
 "Language: hy\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.6.2\n"
+"X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-03-01 06:17+0000\n"
 
 #: src/Plug.vala:23
 msgid "Security & Privacy"
-msgstr ""
+msgstr "Անվտանգություն և գաղտնիություն"
 
 #: src/Plug.vala:24
 msgid "Configure firewall, screen lock, and activity information"
-msgstr ""
+msgstr "Կարգավորել հրապատը, էկրանի կողպումն և գործունեության տվյալները"
 
 #: src/Plug.vala:51
 msgid "Privacy"
-msgstr ""
+msgstr "Գաղտնիություն"
 
 #: src/Plug.vala:52 src/Plug.vala:86 src/Plug.vala:87 src/Plug.vala:88
 #: src/Views/LockPanel.vala:26
 msgid "Locking"
-msgstr ""
+msgstr "Կողպում"
 
 #: src/Plug.vala:53 src/Plug.vala:89 src/Views/FirewallPanel.vala:49
 msgid "Firewall"
-msgstr ""
+msgstr "Հրապատ"
 
 #: src/Plug.vala:54 src/Plug.vala:90 src/Plug.vala:93 src/Plug.vala:98
 #: src/Plug.vala:103 src/Plug.vala:108 src/Views/HouseKeepingPanel.vala:31
 msgid "Housekeeping"
-msgstr ""
+msgstr "Մաքրություն"
 
 #: src/Plug.vala:55 src/Plug.vala:111 src/Views/LocationPanel.vala:35
 msgid "Location Services"
-msgstr ""
+msgstr "Տեղորոշման ծառայություններ"
 
 #: src/Plug.vala:84 src/Plug.vala:85 src/Views/TrackPanel.vala:31
 msgid "History"
-msgstr ""
+msgstr "Պատմություն"
 
 #: src/Plug.vala:85 src/Widgets/ClearUsageDialog.vala:71
 msgid "Clear History"
-msgstr ""
+msgstr "Մաքրել պատմությունը"
 
 #: src/Plug.vala:87
 msgid "Lock on sleep"
-msgstr ""
+msgstr "Կողպել քնի ռեժիմին անցնելիս"
 
 #: src/Plug.vala:88
 msgid "Lock after sceen turns off"
-msgstr ""
+msgstr "Կողպել էկրանի անջատումից հետո"
 
 #: src/Plug.vala:94
 msgid "Automatically delete old temporary files"
-msgstr ""
+msgstr "Ավտոմատ ջնջել հին ժամանակավոր ֆայլերը"
 
 #: src/Plug.vala:99
 msgid "Automatically delete old screenshot files"
-msgstr ""
+msgstr "Ավտոմատ ջնջել էկրանի նկարների հին ֆայլերը"
 
 #: src/Plug.vala:104
 msgid "Automatically delete old trashed files"
-msgstr ""
+msgstr "Ավտոմատ ջնջել աղբարկղի հին ֆայլերը"
 
 #: src/Plug.vala:109
 msgid "Number of days to keep trashed and temporary files"
-msgstr ""
+msgstr "Աղբարկղի և ժամանակավոր ֆայլերի պահպանման օրերի քանակը"
 
 #: src/Views/FirewallPanel.vala:68
 msgid "Unlock"
-msgstr ""
+msgstr "Ապակողպել"
 
 #: src/Views/FirewallPanel.vala:230 src/Views/FirewallPanel.vala:246
 #: src/Views/FirewallPanel.vala:259 src/Views/FirewallPanel.vala:266
@@ -93,135 +93,133 @@ msgstr "Անհայտ"
 
 #: src/Views/FirewallPanel.vala:233 src/Views/FirewallPanel.vala:383
 msgid "Allow"
-msgstr ""
+msgstr "Թույլատրել"
 
 #: src/Views/FirewallPanel.vala:236 src/Views/FirewallPanel.vala:384
 msgid "Deny"
-msgstr ""
+msgstr "Արգելել"
 
 #: src/Views/FirewallPanel.vala:239 src/Views/FirewallPanel.vala:385
 msgid "Reject"
-msgstr ""
+msgstr "Մերժել"
 
 #: src/Views/FirewallPanel.vala:242 src/Views/FirewallPanel.vala:386
 msgid "Limit"
-msgstr ""
+msgstr "Սահմանափակել"
 
 #: src/Views/FirewallPanel.vala:261 src/Views/FirewallPanel.vala:416
 msgid "In"
-msgstr ""
+msgstr "Մուտքային"
 
 #: src/Views/FirewallPanel.vala:263 src/Views/FirewallPanel.vala:417
 msgid "Out"
-msgstr ""
+msgstr "Ելքային"
 
 #: src/Views/FirewallPanel.vala:277 src/Views/FirewallPanel.vala:287
 #, c-format
 msgid "%s Ports %s"
-msgstr ""
+msgstr "%s պորտեր %s"
 
 #: src/Views/FirewallPanel.vala:279 src/Views/FirewallPanel.vala:289
 #, c-format
 msgid "%s Port %s"
-msgstr ""
+msgstr "%s պորտ %s"
 
 #: src/Views/FirewallPanel.vala:321 src/Views/FirewallPanel.vala:543
 #: src/Views/HouseKeepingPanel.vala:165 src/Views/TrackPanel.vala:110
 #: src/Views/LocationPanel.vala:118
 msgid "Enabled"
-msgstr ""
+msgstr "Միացված է"
 
 #: src/Views/FirewallPanel.vala:322
 msgid "Version"
-msgstr ""
+msgstr "Տարբերակ"
 
 #: src/Views/FirewallPanel.vala:323
 msgid "Action"
-msgstr ""
+msgstr "Գործողություն"
 
 #: src/Views/FirewallPanel.vala:324
 msgid "Protocol"
-msgstr ""
+msgstr "Արձանագրություն"
 
 #: src/Views/FirewallPanel.vala:325
 msgid "Direction"
-msgstr ""
+msgstr "Ուղղություն"
 
 #: src/Views/FirewallPanel.vala:326
-#, fuzzy
 msgid "To"
-msgstr "Ում՝"
+msgstr "Նպատակակետ"
 
 #: src/Views/FirewallPanel.vala:327
-#, fuzzy
 msgid "From"
-msgstr "Ումից՝"
+msgstr "Աղբյուր"
 
 #: src/Views/FirewallPanel.vala:389
 msgid "Action:"
-msgstr ""
+msgstr "Գործողություն՝"
 
 #: src/Views/FirewallPanel.vala:399
 msgid "Protocol:"
-msgstr ""
+msgstr "Արձանագրություն՝"
 
 #: src/Views/FirewallPanel.vala:407
 msgid "Both"
-msgstr ""
+msgstr "Երկուսն էլ"
 
 #: src/Views/FirewallPanel.vala:410
 msgid "Version:"
-msgstr ""
+msgstr "Տարբերակ՝"
 
 #: src/Views/FirewallPanel.vala:420
 msgid "Direction:"
-msgstr ""
+msgstr "Ուղղություն՝"
 
 #: src/Views/FirewallPanel.vala:427
 #, c-format
 msgid "%d or %d-%d"
-msgstr ""
+msgstr "%d կամ %d-%d"
 
 #: src/Views/FirewallPanel.vala:430
 msgid "Ports:"
-msgstr ""
+msgstr "Պորտեր՝"
 
 #: src/Views/FirewallPanel.vala:435
 msgid "Add Rule"
-msgstr ""
+msgstr "Ավելացնել կանոն"
 
 #: src/Views/FirewallPanel.vala:547 src/Views/HouseKeepingPanel.vala:171
 #: src/Views/TrackPanel.vala:114 src/Views/LocationPanel.vala:123
 msgid "Disabled"
-msgstr ""
+msgstr "Անջատված"
 
 #: src/Views/HouseKeepingPanel.vala:36
 msgid "Automatically Delete:"
-msgstr ""
+msgstr "Ավտոմատ ջնջել՝"
 
 #: src/Views/HouseKeepingPanel.vala:48
 msgid "Old temporary files"
-msgstr ""
+msgstr "Հին ժամանակավոր ֆայլեր"
 
 #: src/Views/HouseKeepingPanel.vala:61
 msgid "Downloaded files"
-msgstr ""
+msgstr "Ներբեռնված ֆայլեր"
 
 #: src/Views/HouseKeepingPanel.vala:69
 msgid "Screenshot files"
-msgstr ""
+msgstr "Էկրանի նկարների ֆայլեր"
 
 #: src/Views/HouseKeepingPanel.vala:88
 msgid "Trashed files"
-msgstr ""
+msgstr "Աղբարկղ տեղափոխված ֆայլեր"
 
 #: src/Views/HouseKeepingPanel.vala:91
 msgid "Delete Old Files After:"
-msgstr ""
+msgstr "Հին ֆայլերը ջնջել՝"
 
 #: src/Views/HouseKeepingPanel.vala:118
 msgid "Open Trash…"
-msgstr ""
+msgstr "Բացել աղբարկղը…"
 
 #: src/Views/HouseKeepingPanel.vala:147
 #, c-format
@@ -232,29 +230,33 @@ msgid_plural ""
 "Old files can be automatically deleted after %u days to save space and help "
 "protect your privacy."
 msgstr[0] ""
+"Տեղ խնայելու և Ձեր գաղտնիությունը պաշտպանելու համար հին ֆայլերը կարող են "
+"ավտոմատ ջնջվել %u օր հետո։"
 msgstr[1] ""
+"Տեղ խնայելու և Ձեր գաղտնիությունը պաշտպանելու համար հին ֆայլերը կարող են "
+"ավտոմատ ջնջվել %u օր հետո։"
 
 #: src/Views/HouseKeepingPanel.vala:153
 msgid "Day"
 msgid_plural "Days"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Օր"
+msgstr[1] "Օր"
 
 #: src/Views/HouseKeepingPanel.vala:168
 msgid "Partially Enabled"
-msgstr ""
+msgstr "Մասամբ միացված է"
 
 #: src/Views/LockPanel.vala:31
 msgid "Lock on suspend:"
-msgstr ""
+msgstr "Կողպել կասեցման ժամանակ՝"
 
 #: src/Views/LockPanel.vala:37
 msgid "Lock after screen turns off:"
-msgstr ""
+msgstr "Կողպել էկրանի անջատումից հետո՝"
 
 #: src/Views/LockPanel.vala:60
 msgid "Forbid new USB devices when locked:"
-msgstr ""
+msgstr "Արգելել նոր USB սարքերը, երբ համակարգիչը կողպված է՝"
 
 #: src/Views/TrackPanel.vala:29
 #, c-format
@@ -264,168 +266,185 @@ msgid ""
 "setting, usage data is never transmitted off of this device or to third "
 "parties."
 msgstr ""
+"%s-ը կարող է տեղում պահել օգտագործման տվյալներ՝ լրացուցիչ գործառույթներ "
+"ապահովելու համար, օրինակ՝ վերջերս օգտագործված ֆայլերի առաջարկ և ավելի "
+"համապատասխան տեղային որոնում։ Անկախ այս կարգավորումից՝ օգտագործման տվյալներն "
+"երբեք չեն փոխանցվում այս սարքից դուրս կամ երրորդ կողմերին։"
 
 #: src/Views/TrackPanel.vala:41
 #, c-format
 msgid "%s won't retain any further usage data."
-msgstr ""
+msgstr "%s-ն այլևս չի պահի օգտագործման տվյալներ։"
 
 #: src/Views/TrackPanel.vala:42
 msgid "The additional functionality that this data provides will be affected."
-msgstr ""
+msgstr "Դա կազդի այս տվյալների ապահոված լրացուցիչ գործառույթների վրա։"
 
 #: src/Views/TrackPanel.vala:43
 msgid ""
 "This may not prevent apps from recording their own usage data, such as "
 "browser history."
 msgstr ""
+"Սա կարող է չխանգարել հավելվածներին գրանցել իրենց օգտագործման տվյալները, "
+"օրինակ՝ դիտարկչի պատմությունը։"
 
 #: src/Views/TrackPanel.vala:46
 msgid "History Is Disabled"
-msgstr ""
+msgstr "Պատմությունն անջատված է"
 
 #: src/Views/TrackPanel.vala:66
 msgid "Clear History…"
-msgstr ""
+msgstr "Մաքրել պատմությունը…"
 
 #: src/Views/TrackPanel.vala:104
 msgid "Your system"
-msgstr ""
+msgstr "Ձեր համակարգը"
 
 #: src/Views/LocationPanel.vala:33
 msgid "Allow the apps below to determine your location"
-msgstr ""
+msgstr "Թույլատրել ստորև նշված հավելվածներին որոշել Ձեր գտնվելու վայրը"
 
 #: src/Views/LocationPanel.vala:42
 msgid "No Apps Are Using Location Services"
-msgstr ""
+msgstr "Տեղորոշման ծառայություններ օգտագործող հավելվածներ չկան"
 
 #: src/Views/LocationPanel.vala:43
 msgid ""
 "When apps are installed that use location services they will automatically "
 "appear here."
 msgstr ""
+"Տեղորոշման ծառայություններ օգտագործող հավելվածները տեղադրվելուց հետո ավտոմատ "
+"կհայտնվեն այստեղ։"
 
 #: src/Views/LocationPanel.vala:59
 msgid "Location Services Are Disabled"
-msgstr ""
+msgstr "Տեղորոշման ծառայություններն անջատված են"
 
 #: src/Views/LocationPanel.vala:61
 msgid ""
 "While location services are disabled, location requests from apps will be "
 "automatically rejected."
 msgstr ""
+"Քանի դեռ տեղորոշման ծառայություններն անջատված են, հավելվածների տեղորոշման "
+"հարցումներն ավտոմատ կմերժվեն։"
 
 #: src/Views/LocationPanel.vala:62
 msgid ""
 "The additional functionality that location access provides in those apps "
 "will be affected."
 msgstr ""
+"Դա կազդի այդ հավելվածներում տեղորոշման հասանելիության ապահոված լրացուցիչ "
+"գործառույթների վրա։"
 
 #: src/Views/LocationPanel.vala:63
 msgid ""
 "This will not prevent apps from trying to determine your location based on "
 "IP address."
 msgstr ""
+"Սա չի խանգարի հավելվածներին փորձել որոշել Ձեր գտնվելու վայրը IP հասցեի հիման "
+"վրա։"
 
 #: src/Views/LocationPanel.vala:200
 #, c-format
 msgid "Allow %s to use location services"
-msgstr ""
+msgstr "Թույլատրել %s-ին օգտագործել տեղորոշման ծառայությունները"
 
 #: src/Widgets/AppChooser.vala:32
 msgid "Search Application"
-msgstr ""
+msgstr "Որոնել հավելված"
 
 #: src/Widgets/ClearUsageDialog.vala:24
 msgid "Clear system-collected file and app usage history"
 msgstr ""
+"Մաքրել համակարգի հավաքած ֆայլերի և հավելվածների օգտագործման պատմությունը"
 
 #: src/Widgets/ClearUsageDialog.vala:25
 msgid ""
 "The data from the selected time frame will be permanently deleted and cannot "
 "be restored"
 msgstr ""
+"Ընտրված ժամանակահատվածի տվյալներն ընդմիշտ կջնջվեն, և հնարավոր չի լինի դրանք "
+"վերականգնել"
 
 #: src/Widgets/ClearUsageDialog.vala:32
 msgid "The past hour"
-msgstr ""
+msgstr "Վերջին ժամը"
 
 #: src/Widgets/ClearUsageDialog.vala:36
 msgid "The past day"
-msgstr ""
+msgstr "Վերջին օրը"
 
 #: src/Widgets/ClearUsageDialog.vala:40
 msgid "The past week"
-msgstr ""
+msgstr "Վերջին շաբաթը"
 
 #: src/Widgets/ClearUsageDialog.vala:44
 msgid "From:"
-msgstr "Ումից՝"
+msgstr "Սկիզբ՝"
 
 #: src/Widgets/ClearUsageDialog.vala:48
 msgid "All time"
-msgstr ""
+msgstr "Ամբողջ ժամանակահատվածը"
 
 #: src/Widgets/ClearUsageDialog.vala:53
 msgid "To:"
-msgstr "Ում՝"
+msgstr "Ավարտ՝"
 
 #: src/Widgets/ExcludeTreeView.vala:68
 msgid "Add Application…"
-msgstr ""
+msgstr "Ավելացնել հավելված…"
 
 #: src/Widgets/ExcludeTreeView.vala:72
 msgid "Add Folder…"
-msgstr ""
+msgstr "Ավելացնել պանակ…"
 
 #: src/Widgets/ExcludeTreeView.vala:75
 msgid "Select a folder to blacklist"
-msgstr ""
+msgstr "Ընտրեք պանակ՝ սև ցուցակում ավելացնելու համար"
 
 #: src/Widgets/ExcludeTreeView.vala:76
 msgid "Add"
-msgstr ""
+msgstr "Ավելացնել"
 
 #: src/Widgets/ExcludeTreeView.vala:93
 msgid "Delete"
-msgstr ""
+msgstr "Ջնջել"
 
 #: src/Widgets/ExcludeTreeView.vala:137
 msgid "Do not collect data from the following:"
-msgstr ""
+msgstr "Չհավաքել տվյալներ հետևյալից՝"
 
 #: src/Widgets/IncludeTreeView.vala:85
 msgid "Data Sources:"
-msgstr ""
+msgstr "Տվյալների աղբյուրներ՝"
 
 #: src/Widgets/IncludeTreeView.vala:91
 msgid "Chat Logs"
-msgstr ""
+msgstr "Զրույցների մատյաններ"
 
 #: src/Widgets/IncludeTreeView.vala:92
 msgid "Documents"
-msgstr ""
+msgstr "Փաստաթղթեր"
 
 #: src/Widgets/IncludeTreeView.vala:93
 msgid "Music"
-msgstr ""
+msgstr "Երաժշտություն"
 
 #: src/Widgets/IncludeTreeView.vala:94
 msgid "Pictures"
-msgstr ""
+msgstr "Նկարներ"
 
 #: src/Widgets/IncludeTreeView.vala:97
 msgid "Presentations"
-msgstr ""
+msgstr "Ներկայացումներ"
 
 #: src/Widgets/IncludeTreeView.vala:103
 msgid "Spreadsheets"
-msgstr ""
+msgstr "Աղյուսակներ"
 
 #: src/Widgets/IncludeTreeView.vala:107
 msgid "Videos"
-msgstr ""
+msgstr "Տեսանյութեր"
 
 #~ msgid "Cancel"
 #~ msgstr "Չեղարկել"
