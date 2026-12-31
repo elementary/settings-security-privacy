@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extra\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-23 22:24+0000\n"
+"POT-Creation-Date: 2026-12-31 03:49+0000\n"
 "PO-Revision-Date: 2023-07-08 21:07+0000\n"
 "Last-Translator: Allan Nordhøy <epost@anotheragency.no>\n"
 "Language-Team: Norwegian Bokmål <https://l10n.elementary.io/projects/"
@@ -39,51 +39,53 @@ msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
 #: data/security-privacy.metainfo.xml.in:48
-#: data/security-privacy.metainfo.xml.in:60
+#: data/security-privacy.metainfo.xml.in:57
 #: data/security-privacy.metainfo.xml.in:69
-#: data/security-privacy.metainfo.xml.in:83
-#: data/security-privacy.metainfo.xml.in:97
-#: data/security-privacy.metainfo.xml.in:107
-#: data/security-privacy.metainfo.xml.in:120
+#: data/security-privacy.metainfo.xml.in:78
+#: data/security-privacy.metainfo.xml.in:92
+#: data/security-privacy.metainfo.xml.in:106
+#: data/security-privacy.metainfo.xml.in:116
+#: data/security-privacy.metainfo.xml.in:129
 msgid "Minor updates:"
 msgstr "Småoppdateringer:"
 
 #: data/security-privacy.metainfo.xml.in:50
-#: data/security-privacy.metainfo.xml.in:62
-#: data/security-privacy.metainfo.xml.in:72
-#: data/security-privacy.metainfo.xml.in:86
-#: data/security-privacy.metainfo.xml.in:100
+#: data/security-privacy.metainfo.xml.in:59
+#: data/security-privacy.metainfo.xml.in:71
+#: data/security-privacy.metainfo.xml.in:81
+#: data/security-privacy.metainfo.xml.in:95
 #: data/security-privacy.metainfo.xml.in:109
-#: data/security-privacy.metainfo.xml.in:122
+#: data/security-privacy.metainfo.xml.in:118
+#: data/security-privacy.metainfo.xml.in:131
 msgid "Translation updates"
 msgstr "Oversettelsesoppdateringer"
 
-#: data/security-privacy.metainfo.xml.in:71
+#: data/security-privacy.metainfo.xml.in:80
 msgid "Improved screen reader accessibility"
 msgstr ""
 
-#: data/security-privacy.metainfo.xml.in:79
-#: data/security-privacy.metainfo.xml.in:93
-#: data/security-privacy.metainfo.xml.in:116
+#: data/security-privacy.metainfo.xml.in:88
+#: data/security-privacy.metainfo.xml.in:102
+#: data/security-privacy.metainfo.xml.in:125
 msgid "New features:"
 msgstr "Nye funksjoner:"
 
-#: data/security-privacy.metainfo.xml.in:81
+#: data/security-privacy.metainfo.xml.in:90
 msgid "Automatically clean up screenshots with Housekeeping"
 msgstr ""
 
-#: data/security-privacy.metainfo.xml.in:85
+#: data/security-privacy.metainfo.xml.in:94
 msgid "Only list installed apps in the Location panel"
 msgstr ""
 
-#: data/security-privacy.metainfo.xml.in:95
+#: data/security-privacy.metainfo.xml.in:104
 msgid "Use the location portal"
 msgstr ""
 
-#: data/security-privacy.metainfo.xml.in:99
+#: data/security-privacy.metainfo.xml.in:108
 msgid "New location icon"
 msgstr ""
 
-#: data/security-privacy.metainfo.xml.in:118
+#: data/security-privacy.metainfo.xml.in:127
 msgid "Option to forbid new USB devices while locked"
 msgstr ""
