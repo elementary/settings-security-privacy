@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: maya\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-23 22:24+0000\n"
+"POT-Creation-Date: 2026-12-31 03:49+0000\n"
 "PO-Revision-Date: 2025-05-21 15:55+0000\n"
 "Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/settings/"
@@ -20,67 +20,68 @@ msgstr ""
 "X-Generator: Weblate 5.11.4\n"
 "X-Launchpad-Export-Date: 2017-03-14 07:25+0000\n"
 
-#: src/Plug.vala:23
+#: src/Plug.vala:25
 msgid "Security & Privacy"
 msgstr "Seguridad y privacidad"
 
-#: src/Plug.vala:24
+#: src/Plug.vala:26
 msgid "Configure firewall, screen lock, and activity information"
 msgstr ""
 "Configure el cortafuegos, el bloqueo de pantalla y la información de "
 "actividades"
 
-#: src/Plug.vala:51
+#: src/Plug.vala:60
 msgid "Privacy"
 msgstr "Privacidad"
 
-#: src/Plug.vala:52 src/Plug.vala:86 src/Plug.vala:87 src/Plug.vala:88
+#. HAVE_ZEITGEIST
+#: src/Plug.vala:62 src/Plug.vala:98 src/Plug.vala:99 src/Plug.vala:100
 #: src/Views/LockPanel.vala:26
 msgid "Locking"
 msgstr "Bloqueo"
 
-#: src/Plug.vala:53 src/Plug.vala:89 src/Views/FirewallPanel.vala:49
+#: src/Plug.vala:63 src/Plug.vala:101 src/Views/FirewallPanel.vala:49
 msgid "Firewall"
 msgstr "Cortafuegos"
 
-#: src/Plug.vala:54 src/Plug.vala:90 src/Plug.vala:93 src/Plug.vala:98
-#: src/Plug.vala:103 src/Plug.vala:108 src/Views/HouseKeepingPanel.vala:31
+#: src/Plug.vala:64 src/Plug.vala:102 src/Plug.vala:105 src/Plug.vala:110
+#: src/Plug.vala:115 src/Plug.vala:120 src/Views/HouseKeepingPanel.vala:31
 msgid "Housekeeping"
 msgstr "Mantenimiento"
 
-#: src/Plug.vala:55 src/Plug.vala:111 src/Views/LocationPanel.vala:35
+#: src/Plug.vala:65 src/Plug.vala:123 src/Views/LocationPanel.vala:35
 msgid "Location Services"
 msgstr "Servicios de ubicación"
 
-#: src/Plug.vala:84 src/Plug.vala:85 src/Views/TrackPanel.vala:31
+#: src/Plug.vala:95 src/Plug.vala:96 src/Views/TrackPanel.vala:31
 msgid "History"
 msgstr "Historial"
 
-#: src/Plug.vala:85 src/Widgets/ClearUsageDialog.vala:71
+#: src/Plug.vala:96 src/Widgets/ClearUsageDialog.vala:71
 msgid "Clear History"
 msgstr "Limpiar historial"
 
-#: src/Plug.vala:87
+#: src/Plug.vala:99
 msgid "Lock on sleep"
 msgstr "Bloquear en reposo"
 
-#: src/Plug.vala:88
+#: src/Plug.vala:100
 msgid "Lock after sceen turns off"
 msgstr "Bloquear al apagarse la pantalla"
 
-#: src/Plug.vala:94
+#: src/Plug.vala:106
 msgid "Automatically delete old temporary files"
 msgstr "Eliminar archivos temporales antiguos automáticamente"
 
-#: src/Plug.vala:99
+#: src/Plug.vala:111
 msgid "Automatically delete old screenshot files"
 msgstr "Eliminar capturas de pantalla antiguas automáticamente"
 
-#: src/Plug.vala:104
+#: src/Plug.vala:116
 msgid "Automatically delete old trashed files"
 msgstr "Eliminar archivos antiguos en la papelera automáticamente"
 
-#: src/Plug.vala:109
+#: src/Plug.vala:121
 msgid "Number of days to keep trashed and temporary files"
 msgstr "Número de días para conservar archivos temporales y de la papelera"
 
