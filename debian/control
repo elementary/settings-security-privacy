@@ -2,7 +2,7 @@ Source: io.elementary.settings.security-privacy
 Section: x11
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                gettext,
                libglib2.0-dev,
                libgranite-7-dev,
@@ -13,7 +13,7 @@ Build-Depends: debhelper (>= 10.5.1),
                meson (>= 0.46.1),
                valac (>= 0.34.1)
 Standards-Version: 4.1.1
-Homepage: https://github.com/elementary/switchboard-plug-security-privacy
+Homepage: https://github.com/elementary/settings-security-privacy
 
 Package: io.elementary.settings.security-privacy
 Architecture: any
